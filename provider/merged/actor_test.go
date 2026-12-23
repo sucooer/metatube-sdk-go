@@ -7,7 +7,6 @@ import (
 
 	"github.com/metatube-community/metatube-sdk-go/model"
 	"github.com/metatube-community/metatube-sdk-go/provider"
-
 	// Sub-providers registered for the merge tests. Only a small,
 	// reliable subset is imported so the live tests stay fast; the
 	// aggregator itself enumerates whatever is registered.
